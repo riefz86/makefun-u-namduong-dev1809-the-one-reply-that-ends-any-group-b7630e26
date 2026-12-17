@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "New rule: whoever types next has to host Thanksgiving, "
-    "do the dishes, and explain crypto to Grandma."
+    "New rule: whoever types next hosts Thanksgiving, "
+    "does the dishes, and explains crypto to Grandma — including the dip."
 )
 
 
